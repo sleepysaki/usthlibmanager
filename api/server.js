@@ -27,6 +27,6 @@ app.use('/api/users',userRoutes)
 app.use('/api/loans', loanRoutes);
 app.use('/api/books', reviewRoutes); 
 
-app.listen(PORT,()=>{
+app.listen(PORT, '0.0.0.0',()=>{
     console.log(`Listening on port: ${PORT}`)
 })
