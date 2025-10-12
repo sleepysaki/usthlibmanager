@@ -18,4 +18,10 @@ const fileFilter = (req, file, cb) => {
   else cb(new Error('Only image files are allowed (jpeg, jpg, png)'));
 };
 
-module.exports = multer({ storage, fileFilter });
+const upload = multer({
+    storage,
+    limits: { fileSize: 5 * 1024 * 1024 }, // 5 MB limit
+    fileFilter,
+});
+
+module.exports = upload;

@@ -9,6 +9,8 @@ const authorRoutes = require("./routes/authorRoutes")
 const userRoutes = require('./routes/userRoutes')
 const loanRoutes = require('./routes/loanRoutes');
 const reviewRoutes = require('./routes/reviewRoutes');
+const multer = require('multer');
+const upload = multer({ dest: "uploads/" });
 
 connectDB();
 
@@ -25,7 +27,8 @@ app.use('/api/books',bookRoutes);
 app.use("/api/authors",authorRoutes);
 app.use('/api/users',userRoutes)
 app.use('/api/loans', loanRoutes);
-app.use('/api/books', reviewRoutes); 
+app.use('/api/books', reviewRoutes);
+app.use("/uploads", express.static("uploads"));
 
 app.listen(PORT, '0.0.0.0',()=>{
     console.log(`Listening on port: ${PORT}`)
