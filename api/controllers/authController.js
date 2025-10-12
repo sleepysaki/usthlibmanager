@@ -2,7 +2,6 @@ const bcrypt = require("bcryptjs");
 const User = require("../models/User");
 const { generateToken } = require("../utils/jwt");
 
-// REGISTER
 exports.register = async (req, res) => {
     try {
         const { username, email, password, role } = req.body;
@@ -25,7 +24,6 @@ exports.register = async (req, res) => {
     }
 };
 
-// LOGIN
 exports.login = async (req, res) => {
     try {
         const { email, password } = req.body;
