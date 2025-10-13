@@ -36,6 +36,7 @@ exports.loginUserService = async ({ email, password }) => {
       id: user._id,
       username: user.username,
       email: user.email,
+      role: user.role,
     },
   };
 };

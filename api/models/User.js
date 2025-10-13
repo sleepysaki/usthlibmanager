@@ -18,6 +18,11 @@ const userSchema = new mongoose.Schema({
     profilePicture:{
         type:String,
         default: ""
+    },
+    role: {
+        type: String,
+        enum: ["USER", "ADMIN"],
+        default: "USER"
     }
 },{timestamps:true})
 
