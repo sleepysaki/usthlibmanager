@@ -1,4 +1,4 @@
-package com.exemple.usthlibraryfrontend.screen
+package vn.edu.usth.libmanager.screen
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.Button
@@ -12,9 +12,9 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
-import com.exemple.usthlibraryfrontend.data.SessionManager
-import com.exemple.usthlibraryfrontend.remote.LoginRequest
-import com.exemple.usthlibraryfrontend.remote.UserService
+import vn.edu.usth.libmanager.data.SessionManager
+import vn.edu.usth.libmanager.remote.LoginRequest
+import vn.edu.usth.libmanager.remote.UserService
 import kotlinx.coroutines.launch
 
 @Composable

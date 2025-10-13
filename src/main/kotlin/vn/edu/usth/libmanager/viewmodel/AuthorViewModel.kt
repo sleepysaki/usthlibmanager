@@ -1,9 +1,9 @@
-package com.exemple.usthlibraryfrontend.viewmodel
+package vn.edu.usth.libmanager.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.exemple.usthlibraryfrontend.data.repository.AuthorRepository
-import com.exemple.usthlibraryfrontend.model.Author
+import vn.edu.usth.libmanager.data.repository.AuthorRepository
+import vn.edu.usth.libmanager.model.Author
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch

@@ -1,8 +1,8 @@
-package com.exemple.usthlibraryfrontend.data
+package vn.edu.usth.libmanager.data
 
 import android.content.Context
 import android.content.SharedPreferences
-import com.exemple.usthlibraryfrontend.model.AuthUser
+import vn.edu.usth.libmanager.model.AuthUser
 import androidx.core.content.edit
 
 class SessionManager(context: Context) {

@@ -1,6 +1,6 @@
-package com.exemple.usthlibraryfrontend.remote
+package vn.edu.usth.libmanager.remote
 
-import com.exemple.usthlibraryfrontend.model.Author
+import vn.edu.usth.libmanager.model.Author
 import retrofit2.Response
 import retrofit2.http.*
 

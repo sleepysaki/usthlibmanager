@@ -1,4 +1,4 @@
-package com.exemple.usthlibraryfrontend.remote
+package vn.edu.usth.libmanager.remote
 
 import io.ktor.client.*
 import io.ktor.client.engine.cio.*

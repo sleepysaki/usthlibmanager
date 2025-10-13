@@ -1,4 +1,4 @@
-package com.exemple.usthlibraryfrontend
+package vn.edu.usth.libmanager
 
 import android.annotation.SuppressLint
 import android.os.Build
@@ -23,14 +23,14 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.exemple.usthlibraryfrontend.screen.AuthorScreen
-import com.exemple.usthlibraryfrontend.screen.BookManager
-import com.exemple.usthlibraryfrontend.screen.HomeScreen
-import com.exemple.usthlibraryfrontend.screen.LoanScreen
-import com.exemple.usthlibraryfrontend.screen.LoginScreen
-import com.exemple.usthlibraryfrontend.screen.RegisterScreen
-import com.exemple.usthlibraryfrontend.screen.ReviewScreen
-import com.exemple.usthlibraryfrontend.screen.UserScreen
+import vn.edu.usth.libmanager.screen.AuthorScreen
+import vn.edu.usth.libmanager.screen.BookManager
+import vn.edu.usth.libmanager.screen.HomeScreen
+import vn.edu.usth.libmanager.screen.LoanScreen
+import vn.edu.usth.libmanager.screen.LoginScreen
+import vn.edu.usth.libmanager.screen.RegisterScreen
+import vn.edu.usth.libmanager.screen.ReviewScreen
+import vn.edu.usth.libmanager.screen.UserScreen
 
 enum class LibManageScreen(val title: Int) {
     Home(title = R.string.home),

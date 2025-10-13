@@ -1,4 +1,4 @@
-package com.exemple.usthlibraryfrontend.screen
+package vn.edu.usth.libmanager.screen
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.border
@@ -38,11 +38,11 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.exemple.usthlibraryfrontend.R
-import com.exemple.usthlibraryfrontend.model.Role
-import com.exemple.usthlibraryfrontend.model.User
-import com.exemple.usthlibraryfrontend.model.users
-import com.exemple.usthlibraryfrontend.viewmodel.UserViewModel
+import vn.edu.usth.libmanager.R
+import vn.edu.usth.libmanager.model.Role
+import vn.edu.usth.libmanager.model.User
+import vn.edu.usth.libmanager.model.users
+import vn.edu.usth.libmanager.viewmodel.UserViewModel
 
 @Composable
 fun UserScreen(

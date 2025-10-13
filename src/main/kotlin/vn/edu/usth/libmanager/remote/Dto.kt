@@ -1,6 +1,6 @@
-package com.exemple.usthlibraryfrontend.remote
+package vn.edu.usth.libmanager.remote
 
-import com.exemple.usthlibraryfrontend.model.AuthUser
+import vn.edu.usth.libmanager.model.AuthUser
 import kotlinx.serialization.Serializable
 
 @Serializable

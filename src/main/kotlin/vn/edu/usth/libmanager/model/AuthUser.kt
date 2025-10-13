@@ -1,4 +1,4 @@
-package com.exemple.usthlibraryfrontend.model
+package vn.edu.usth.libmanager.model
 
 import kotlinx.serialization.Serializable
 
