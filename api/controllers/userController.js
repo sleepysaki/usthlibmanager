@@ -2,13 +2,13 @@ const userService = require("../services/userService");
 
 exports.register = async (req, res) => {
   try {
-    const { fullname, email, password } = req.body;
-    if (!fullname || !email || !password) {
+    const { username, email, password } = req.body;
+    if (!username || !email || !password) {
       return res.status(400).json({ message: "Missing fields" });
     }
 
     try {
-      const user = await userService.registerUserService({ fullname, email, password });
+      const user = await userService.registerUserService({ username, email, password });
       return res.status(201).json({ message: "User created successfully", user });
     } catch (err) {
       if (err.message === "exists") {
@@ -46,10 +46,10 @@ exports.login = async (req, res) => {
 
 exports.getAllUsers = async (req, res) => {
   try {
-    const { fullname, email, page = 1, limit = 10 } = req.query;
+    const { username, email, page = 1, limit = 10 } = req.query;
 
     const filters = {};
-    if (fullname) filters.fullname = { $regex: fullname, $options: "i" };
+    if (username) filters.username = { $regex: username, $options: "i" };
     if (email) filters.email = { $regex: email, $options: "i" };
 
     const { users, totalUsers } = await userService.getAllUsersService(filters, page, limit);

@@ -2,20 +2,20 @@ const User = require("../models/User");
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
 
-exports.registerUserService = async ({ fullname, email, password }) => {
-  const existingUser = await User.findOne({ email });
-  if (existingUser) throw new Error("exists");
+exports.registerUserService = async ({ username, email, password }) => {
+    const existingUser = await User.findOne({ email });
+    if (existingUser) throw new Error("exists");
 
-  const hashedPassword = await bcrypt.hash(password, 10);
-  const newUser = new User({ fullname, email, password: hashedPassword });
-  await newUser.save();
+    const newUser = new User({ username, email, password });
+    await newUser.save();
 
-  return {
-    id: newUser._id,
-    fullname: newUser.fullname,
-    email: newUser.email,
-  };
+    return {
+        id: newUser._id,
+        username: newUser.username,
+        email: newUser.email,
+    };
 };
+
 
 exports.loginUserService = async ({ email, password }) => {
   const user = await User.findOne({ email });
@@ -34,7 +34,7 @@ exports.loginUserService = async ({ email, password }) => {
     token,
     user: {
       id: user._id,
-      fullname: user.fullname,
+      username: user.username,
       email: user.email,
     },
   };
@@ -64,7 +64,7 @@ exports.uploadProfilePictureService = async (id, filename) => {
 
   return {
     id: user._id,
-    fullname: user.fullname,
+    username: user.username,
     email: user.email,
     profilePicture: `/uploads/${filename}`,
   };
